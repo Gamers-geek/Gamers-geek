@@ -70,11 +70,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-JavaScript       6 hrs 10 mins         ████████░░░░░░░░░░░░░░░░░   32.58 %
-PHP              5 hrs 57 mins         ████████░░░░░░░░░░░░░░░░░   31.45 %
-TypeScript       3 hrs 24 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.96 %
-Blade Template   50 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 %
-YAML             44 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 %
+PHP              7 hrs 9 mins          █████████░░░░░░░░░░░░░░░░   35.53 %
+JavaScript       6 hrs 10 mins         ███████▓░░░░░░░░░░░░░░░░░   30.64 %
+TypeScript       3 hrs 24 mins         ████▒░░░░░░░░░░░░░░░░░░░░   16.89 %
+Blade Template   50 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.14 %
+YAML             44 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 %
 ```
 
 <!--END_SECTION:waka-->
